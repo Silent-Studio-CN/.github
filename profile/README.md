@@ -15,11 +15,11 @@ SilentStudio 诞生于 2022 年 8 月。
 
 那时我还是个平平无奇的初一新生——现在也还是平平无奇，只是多写了几年代码。
 
-小学的时候，很幸运我的母校（管小学叫母校？哈哈，我觉得它值得）给了我一个巨大的"泳池"。凭着对计算机纯粹的好奇，我选了"3D 设计"课，用 123D Design 建模，还去参加了个比赛，拿了个二等奖。后来又选了"Python 编程"——讲真的，那课挺无聊的。
+小学的时候，很幸运我的母校给了我一个巨大的"泳池"。凭着对计算机纯粹的好奇，我选了"3D 设计"课，用 123D Design 建模，还去参加了个比赛，拿了个二等奖。后来又选了"Python 编程"——讲真的，那课挺无聊的。
 
 但真正开始写代码，是初中之后的事。
 
-一开始用 VS 2022，后来发现 VSCode 在 Python 上更顺手。然后慢慢接触各种库、各种工具——用得越多，遇到的好东西就越多，但不好的东西也越来越多。其中最让我"深受其害"的，是无厘头的报错、反直觉的设计、还有那种为了盈利不惜牺牲体验的**操作（你懂我在说什么）。
+一开始用 VS 2022，后来发现 VSCode 在 Python 上更顺手。然后慢慢接触各种库、各种工具——用得越多，遇到的好东西就越多，但不好的东西也越来越多。其中最让我"深受其害"的，是无厘头的报错、反直觉的设计、还有那种为了盈利不惜牺牲体验的**操作（你懂我在说什么，我就不点名了）。
 
 我们不缺好用的工具，但好用的工具似乎总少了点对人的体谅。
 
@@ -48,10 +48,19 @@ SilentStudio 诞生于 2022 年 8 月。
 ### 所以我们做了这些事
 
 - **报错信息写给人看。** 传错参数？告诉你哪个错了、收到了什么、应该是什么。不翻源码，不猜谜。
+  - 例如：`SlimeMold.find_path()` 传了空坐标，直接告诉你 `start` 是空元组，而不是丢一个 `IndexError` 让你自己查。
+
 - **适配不同习惯。** Windows 用户习惯了 Ctrl+C/V，到了 Mac 发现 Ctrl 不属于你，到了 Ubuntu 又得适应 Ctrl+Shift+C/V。这不是设计者的错，也不是历史的错。我们做的不是纠正，是适配。
+  - 例如：SlimeMold 的命令行输出统一用 `Ctrl+C` 中断，不搞平台差异化。
+
 - **注释说人话。** 下一个维护者——也可能是六个月后的你自己——应该一眼看懂。
+  - 例如：SlimeMold 的 `BFS` 源码注释写的是"这里从终点开始扩散，像气味一样"，而不是"Initialize distance matrix with INF"。
+
 - **文档多语言。** 不是所有人都说英语。翻译花点力气，但值得。
-- **安全政策有温度。** 24 小时内确认漏洞，不追责善意测试者。安全是合作，不是对抗。
+  - 例如：SlimeMold 的 README 提供中、英、日、俄四种语言。
+
+- **安全政策有温度。** 我们会尽快确认（通常不超过 24 小时），不追责善意测试者。安全是合作，不是对抗。
+  - 例如：安全政策里明确写了"不会因善意的测试行为被追责"。
 
 ### 我们的信念
 
@@ -83,10 +92,30 @@ SilentStudio 诞生于 2022 年 8 月。
 
 欢迎一起走。
 
+### SilentStudio 组织架构
+
+```mermaid
+flowchart TD
+    SS[SilentStudio]
+    
+    SS --> SCT[SilentCodeTeams]
+    SS --> SG[SilentGame]
+    SS --> SA[SilentArt]
+    SS --> SD[SilentDev]
+    
+    SCT --> NTD[NetToolDev<br>网络协议安全测试平台<br>code by NetToolDev]
+    SCT --> SLD[Slntar<br>轻量HTTP/HTTPS/WebSocket<br>code by SlntarDevTeams]
+    SCT --> SMD[SlimeMoldDev<br>黏菌启发寻路Python库<br>code by SlimeMoldDev]
+    
+    SG --> TBA1[待公开]
+    SA --> TBA2[待公开]
+    SD --> TBA3[待公开]
+```
+
 ### 如何找到我们
 
-📧 SilentStudio 邮箱：SilentStudio@Home.email.cn <br>
-😊 Silent-xiaoniao 邮箱：Silent_xiaomiao@outlook.com(记得表明来意哦~）
+📧 SilentStudio 邮箱：SilentStudio@Home.email.cn  
+😊 个人邮箱：Silent_xiaomiao@outlook.com（记得表明来意哦~）
 
 📦 项目列表：[SilentStudio-ProjectList](https://github.com/Silent-Studio-CN/SilentStudio-ProjectList)
 
@@ -112,11 +141,11 @@ SilentStudio was born in August 2022.
 
 Back then, I was just an ordinary seventh grader—still ordinary now, just with a few more years of coding under my belt.
 
-In elementary school, I was lucky enough to have a school (elementary school alma mater? Yeah, I think it deserves the title) that gave me a huge "pool" to swim in. Out of pure curiosity about computers, I picked up a "3D Design" class, tinkered with 123D Design, entered a competition, and came out with a second-place prize. Later, I took a "Python Programming" class—honestly? It was pretty boring.
+In elementary school, I was lucky enough to have a school that gave me a huge "pool" to swim in. Out of pure curiosity about computers, I picked up a "3D Design" class, tinkered with 123D Design, entered a competition, and came out with a second-place prize. Later, I took a "Python Programming" class—honestly? It was pretty boring.
 
 But the real coding started in middle school.
 
-I began with VS 2022, then realized VSCode felt much better for Python. Slowly, I started exploring libraries, tools—the more I used, the more good stuff I found. But also, the more bad stuff piled up. The thing that got under my skin the most? Nonsensical error messages, anti-human design, and those **practices that sacrifice experience for profit (you know what I mean).
+I began with VS 2022, then realized VSCode felt much better for Python. Slowly, I started exploring libraries, tools—the more I used, the more good stuff I found. But also, the more bad stuff piled up. The one that frustrated me the most? Nonsensical error messages, counter-intuitive design, and those **practices that sacrifice experience for profit (you know what I mean, I won't name names).
 
 We're not short on good tools. But even the good ones often seem to forget that there's a person on the other end.
 
@@ -138,17 +167,26 @@ The world is already exhausting enough:
 
 It feels like everything is optimized for profit. User experience? Developer experience? That's overhead.
 
-We're not here to change the world—we probably can't. But at least for our own projects, we don't have to do it that way.
+We're not here to change the world—we probably can't. But at least for our own projects, we simply refuse to do it that way.
 
-**How are you supposed to write good code without a good experience?**
+**Good code starts with a good experience.**
 
 ### So We Do This Instead
 
 - **Error messages for humans.** Wrong argument? We tell you which one, what you gave, and what we expected. No source-diving. No guessing.
+  - Example: `SlimeMold.find_path()` with empty coordinates tells you `start` is an empty tuple—not an `IndexError` for you to debug.
+
 - **Adapting to different habits.** Windows users live on Ctrl+C/V. On a Mac, Ctrl suddenly isn't yours anymore. On Ubuntu, it's Ctrl+Shift+C/V. It's nobody's fault—not the designers', not history's. We're not here to correct; we're here to adapt.
+  - Example: SlimeMold's CLI uses `Ctrl+C` consistently across all platforms for interrupt.
+
 - **Comments in plain language.** The next maintainer—or you six months from now—should understand at a glance.
+  - Example: SlimeMold's BFS source says "spread from the goal like a scent" instead of "Initialize distance matrix with INF".
+
 - **Multilingual documentation.** Not everyone speaks English. Translation takes effort. It's worth it.
-- **Security policies with warmth.** We acknowledge vulnerability reports within 24 hours. No penalizing good-faith testers. Security is cooperation, not confrontation.
+  - Example: SlimeMold's README is available in Chinese, English, Japanese, and Russian.
+
+- **Security policies with warmth.** We'll respond as quickly as we can (usually within 24 hours). No penalizing good-faith testers. Security is cooperation, not confrontation.
+  - Example: Our security policy explicitly states that good-faith testers won't be held liable.
 
 ### What We Believe
 
@@ -180,10 +218,30 @@ We're still on the road. We're not there yet. But the direction is right, the pa
 
 You're welcome to walk with us.
 
+### SilentStudio Organization Structure
+
+```mermaid
+flowchart TD
+    SS[SilentStudio]
+    
+    SS --> SCT[SilentCodeTeams]
+    SS --> SG[SilentGame]
+    SS --> SA[SilentArt]
+    SS --> SD[SilentDev]
+    
+    SCT --> NTD[NetToolDev<br>Network Protocol Security Testing Platform<br>code by NetToolDev]
+    SCT --> SLD[Slntar<br>Lightweight HTTP/HTTPS/WebSocket<br>code by SlntarDevTeams]
+    SCT --> SMD[SlimeMoldDev<br>Slime Mold Inspired Pathfinding Library<br>code by SlimeMoldDev]
+    
+    SG --> TBA1[TBA]
+    SA --> TBA2[TBA]
+    SD --> TBA3[TBA]
+```
+
 ### Where to Find Us
 
 📧 SilentStudio Email: SilentStudio@Home.email.cn  
-😊 Silent-xiaoniao Email: Silent_xiaomiao@outlook.com (Please let us know what you're reaching out about!)
+😊 Personal Email: Silent_xiaomiao@outlook.com (Please let us know your purpose!)
 
 📦 Project List: [SilentStudio-ProjectList](https://github.com/Silent-Studio-CN/SilentStudio-ProjectList)
 
