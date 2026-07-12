@@ -105,7 +105,7 @@ flowchart TD
     
     SCT --> NTD[NetToolDev<br>网络协议安全测试平台<br>code by NetToolDev]
     SCT --> SLD[Slntar<br>轻量HTTP/HTTPS/WebSocket<br>code by SlntarDevTeams]
-    SCT --> SMD[SlimeMoldDev<br>黏菌启发寻路Python库<br>code by SlimeMoldDev]
+    SCT --> SMD[SlimeMold<br>黏菌启发寻路Python库<br>code by SlimeMoldDev]
     
     SG --> TBA1[待公开]
     SA --> TBA2[待公开]
@@ -231,7 +231,7 @@ flowchart TD
     
     SCT --> NTD[NetToolDev<br>Network Protocol Security Testing Platform<br>code by NetToolDev]
     SCT --> SLD[Slntar<br>Lightweight HTTP/HTTPS/WebSocket<br>code by SlntarDevTeams]
-    SCT --> SMD[SlimeMoldDev<br>Slime Mold Inspired Pathfinding Library<br>code by SlimeMoldDev]
+    SCT --> SMD[SlimeMold<br>Slime Mold Inspired Pathfinding Library<br>code by SlimeMoldDev]
     
     SG --> TBA1[TBA]
     SA --> TBA2[TBA]
