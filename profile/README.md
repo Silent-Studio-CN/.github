@@ -85,7 +85,7 @@ SilentStudio 诞生于 2022 年 8 月。
 
 ### 如何找到我们
 
-📧 SilentStudio 邮箱：SilentStudio@Home.email.cn
+📧 SilentStudio 邮箱：SilentStudio@Home.email.cn <br>
 😊 Silent-xiaoniao 邮箱：Silent_xiaomiao@outlook.com(记得表明来意哦~）
 
 📦 项目列表：[SilentStudio-ProjectList](https://github.com/Silent-Studio-CN/SilentStudio-ProjectList)
