@@ -117,7 +117,7 @@ flowchart TD
 📧 SilentStudio 邮箱：SilentStudio@Home.email.cn  
 😊 个人邮箱：Silent_xiaomiao@outlook.com（记得表明来意哦~）
 
-📦 项目列表：[SilentStudio-ProjectList](https://github.com/SilentCodeTeams/SilentStudio-ProjectList)
+📦 项目列表：[SilentCodeTeams-ProjectList](https://github.com/SilentCodeTeams/SilentCodeTeams-ProjectList)
 
 项目都在那里，欢迎来逛逛。
 
@@ -243,7 +243,7 @@ flowchart TD
 📧 SilentStudio Email: SilentStudio@Home.email.cn  
 😊 Personal Email: Silent_xiaomiao@outlook.com (Please let us know your purpose!)
 
-📦 Project List: [SilentStudio-ProjectList](https://github.com/SilentCodeTeams/SilentStudio-ProjectList)
+📦 Project List: [SilentCodeTeams-ProjectList](https://github.com/SilentCodeTeams/SilentCodeTeams-ProjectList)
 
 All our projects are there. Feel free to stop by.
 
