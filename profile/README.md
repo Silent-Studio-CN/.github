@@ -103,7 +103,7 @@ flowchart TD
     SS --> SA[SilentArt]
     SS --> SD[SilentDev]
     
-    SCT --> NTD[NetToolDev<br>网络协议安全测试平台<br>code by NetToolDev]
+    SCT --> NZK[Nazu&Ko<br>网络协议安全测试平台<br>code by SilentStudio]
     SCT --> SLD[Slntar<br>轻量HTTP/HTTPS/WebSocket<br>code by SlntarDevTeams]
     SCT --> SMD[SlimeMold<br>黏菌启发寻路Python库<br>code by SlimeMoldDev]
     
@@ -117,7 +117,7 @@ flowchart TD
 📧 SilentStudio 邮箱：SilentStudio@Home.email.cn  
 😊 个人邮箱：Silent_xiaomiao@outlook.com（记得表明来意哦~）
 
-📦 项目列表：[SilentStudio-ProjectList](https://github.com/Silent-Studio-CN/SilentStudio-ProjectList)
+📦 项目列表：[SilentStudio-ProjectList](https://github.com/SilentCodeTeams/SilentStudio-ProjectList)
 
 项目都在那里，欢迎来逛逛。
 
@@ -229,7 +229,7 @@ flowchart TD
     SS --> SA[SilentArt]
     SS --> SD[SilentDev]
     
-    SCT --> NTD[NetToolDev<br>Network Protocol Security Testing Platform<br>code by NetToolDev]
+    SCT --> NZK[Nazu&Ko<br>Network Protocol Security Testing Platform<br>code by SilentStudio]
     SCT --> SLD[Slntar<br>Lightweight HTTP/HTTPS/WebSocket<br>code by SlntarDevTeams]
     SCT --> SMD[SlimeMold<br>Slime Mold Inspired Pathfinding Library<br>code by SlimeMoldDev]
     
@@ -243,7 +243,7 @@ flowchart TD
 📧 SilentStudio Email: SilentStudio@Home.email.cn  
 😊 Personal Email: Silent_xiaomiao@outlook.com (Please let us know your purpose!)
 
-📦 Project List: [SilentStudio-ProjectList](https://github.com/Silent-Studio-CN/SilentStudio-ProjectList)
+📦 Project List: [SilentStudio-ProjectList](https://github.com/SilentCodeTeams/SilentStudio-ProjectList)
 
 All our projects are there. Feel free to stop by.
 
